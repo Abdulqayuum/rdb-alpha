@@ -176,3 +176,5 @@ clear
 ./insert_data.sh
 clear
 ./insert_data.sh
+declare -p OFS
+declare -p IFS
