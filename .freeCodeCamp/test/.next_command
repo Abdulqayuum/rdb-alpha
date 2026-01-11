@@ -211,3 +211,6 @@ clear
 ./insert_data.sh
 ./insert_data.sh
 ./insert_data.sh
+clar
+clear
+ls --color=auto
