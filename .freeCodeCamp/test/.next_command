@@ -174,3 +174,5 @@ chmod +x insert_data.sh
 cat courses.csv
 clear
 ./insert_data.sh
+clear
+./insert_data.sh
