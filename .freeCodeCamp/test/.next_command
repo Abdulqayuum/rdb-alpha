@@ -214,3 +214,4 @@ clear
 clar
 clear
 ls --color=auto
+rm students_test.csv
